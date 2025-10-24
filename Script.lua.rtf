@@ -1,0 +1,132 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2865
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fmodern\fcharset0 Courier-Oblique;\f1\fmodern\fcharset0 Courier;}
+{\colortbl;\red255\green255\blue255;\red89\green92\blue115;\red194\green203\blue241;\red190\green144\blue245;
+\red121\green213\blue230;\red247\green220\blue160;\red119\green162\blue248;\red152\green224\blue144;\red247\green163\blue116;
+\red133\green221\blue203;}
+{\*\expandedcolortbl;;\cssrgb\c42353\c43922\c52549;\cssrgb\c80392\c83922\c95686;\cssrgb\c79608\c65098\c96863;
+\cssrgb\c53725\c86275\c92157;\cssrgb\c97647\c88627\c68627;\cssrgb\c53725\c70588\c98039;\cssrgb\c65098\c89020\c63137;\cssrgb\c98039\c70196\c52941;
+\cssrgb\c58039\c88627\c83529;}
+\paperw8400\paperh11900\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\i\fs28 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 --https://docs.sirius.menu/rayfield
+\f1\i0 \strokec3 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \strokec4 local\strokec3  Rayfield \strokec5 =\strokec3  loadstring(\strokec6 game
+\f0\i \strokec7 :HttpGet
+\f1\i0 \strokec3 (\strokec8 'https://sirius.menu/rayfield'\strokec3 ))()\
+\
+\strokec4 local\strokec3  Window \strokec5 =\strokec3  Rayfield
+\f0\i \strokec7 :CreateWindow
+\f1\i0 \strokec3 (\{\
+   Name \strokec5 =\strokec3  \strokec8 "Parrot Hub"\strokec3 ,\
+   Icon \strokec5 =\strokec3  \strokec9 105871329144205\strokec3 , 
+\f0\i \strokec2 -- Use 0 for no icon
+\f1\i0 \strokec3 \
+   LoadingTitle \strokec5 =\strokec3  \strokec8 "Parrot Hub"\strokec3 ,\
+   LoadingSubtitle \strokec5 =\strokec3  \strokec8 "by Parrot"\strokec3 ,\
+   ShowText \strokec5 =\strokec3  \strokec8 "Rayfield"\strokec3 , 
+\f0\i \strokec2 -- for mobile users to unhide rayfield, change if you'd like
+\f1\i0 \strokec3 \
+   Theme \strokec5 =\strokec3  \strokec8 "Default"\strokec3 ,\
+\
+   ToggleUIKeybind \strokec5 =\strokec3  \strokec8 "K"\strokec3 ,\
+\
+   DisableRayfieldPrompts \strokec5 =\strokec3  false,\
+   DisableBuildWarnings \strokec5 =\strokec3  false,\
+\
+   ConfigurationSaving \strokec5 =\strokec3  \{\
+      Enabled \strokec5 =\strokec3  true,\
+      FolderName \strokec5 =\strokec3  
+\f0\i \strokec10 nil
+\f1\i0 \strokec3 ,\
+      FileName \strokec5 =\strokec3  \strokec8 "Big Hub"\strokec3 \
+   \},\
+\
+   Discord \strokec5 =\strokec3  \{\
+      Enabled \strokec5 =\strokec3  false,\
+      Invite \strokec5 =\strokec3  \strokec8 "noinvitelink"\strokec3 ,\
+      RememberJoins \strokec5 =\strokec3  true\
+   \},\
+\
+   KeySystem \strokec5 =\strokec3  false,\
+   KeySettings \strokec5 =\strokec3  \{\
+      Title \strokec5 =\strokec3  \strokec8 "Example Key"\strokec3 ,\
+      Subtitle \strokec5 =\strokec3  \strokec8 "Key System"\strokec3 ,\
+      Note \strokec5 =\strokec3  \strokec8 "This is to showcase the Rayfield Key System! Type 1 to continue"\strokec3 ,\
+      FileName \strokec5 =\strokec3  \strokec8 "Key"\strokec3 ,\
+      SaveKey \strokec5 =\strokec3  false,\
+      GrabKeyFromSite \strokec5 =\strokec3  false,\
+      Key \strokec5 =\strokec3  \{\strokec8 "1"\strokec3 \}\
+   \}\
+\})\
+\
+\strokec4 local\strokec3  Tab \strokec5 =\strokec3  Window
+\f0\i \strokec7 :CreateTab
+\f1\i0 \strokec3 (\strokec8 "Scripts"\strokec3 , \strokec9 105871329144205\strokec3 ) 
+\f0\i \strokec2 -- Title, Image
+\f1\i0 \strokec3 \
+\
+Rayfield
+\f0\i \strokec7 :Notify
+\f1\i0 \strokec3 (\{\
+   Title \strokec5 =\strokec3  \strokec8 "Notification"\strokec3 ,\
+   Content \strokec5 =\strokec3  \strokec8 "Hii"\strokec3 ,\
+   Duration \strokec5 =\strokec3  \strokec9 6.5\strokec3 ,\
+   Image \strokec5 =\strokec3  \strokec8 "home"\strokec3 ,\
+\})\
+\
+\strokec4 local\strokec3  Button \strokec5 =\strokec3  Tab
+\f0\i \strokec7 :CreateButton
+\f1\i0 \strokec3 (\{\
+   Name \strokec5 =\strokec3  \strokec8 "fly"\strokec3 ,\
+   Callback \strokec5 =\strokec3  
+\f0\i \strokec10 function
+\f1\i0 \strokec3 ()\
+      loadstring(\strokec6 game
+\f0\i \strokec7 :HttpGet
+\f1\i0 \strokec3 (\strokec8 "https://raw.githubusercontent.com/SpyTA/FlyMobile/refs/heads/main/V2"\strokec3 ))()\
+   \strokec4 end\strokec3 ,\
+\})\
+\
+\strokec4 local\strokec3  Button \strokec5 =\strokec3  Tab
+\f0\i \strokec7 :CreateButton
+\f1\i0 \strokec3 (\{\
+   Name \strokec5 =\strokec3  \strokec8 "noclip"\strokec3 ,\
+   Callback \strokec5 =\strokec3  
+\f0\i \strokec10 function
+\f1\i0 \strokec3 ()\
+      loadstring(\strokec6 game
+\f0\i \strokec7 :HttpGet
+\f1\i0 \strokec3 (\strokec8 "https://obj.wearedevs.net/197981/scripts/roblox%20noclip%20GUI.lua"\strokec3 ))()\
+   \strokec4 end\strokec3 ,\
+\})\
+\
+\strokec4 local\strokec3  Button \strokec5 =\strokec3  Tab
+\f0\i \strokec7 :CreateButton
+\f1\i0 \strokec3 (\{\
+   Name \strokec5 =\strokec3  \strokec8 "infinite jumps"\strokec3 ,\
+   Callback \strokec5 =\strokec3  
+\f0\i \strokec10 function
+\f1\i0 \strokec3 ()\
+      loadstring(\strokec6 game
+\f0\i \strokec7 :HttpGet
+\f1\i0 \strokec3 (\strokec8 "https://obj.wearedevs.net/2/scripts/Infinite%20Jump.lua"\strokec3 ))()\
+   \strokec4 end\strokec3 ,\
+\})\
+\
+\strokec4 local\strokec3  Button \strokec5 =\strokec3  Tab
+\f0\i \strokec7 :CreateButton
+\f1\i0 \strokec3 (\{\
+   Name \strokec5 =\strokec3  \strokec8 "walkspeed"\strokec3 ,\
+   Callback \strokec5 =\strokec3  
+\f0\i \strokec10 function
+\f1\i0 \strokec3 ()\
+      loadstring(\strokec6 game
+\f0\i \strokec7 :HttpGet
+\f1\i0 \strokec3 (\strokec8 "https://obj.wearedevs.net/87882/scripts/Walkspeed%20Modifier.lua"\strokec3 ))()\
+   \strokec4 end\strokec3 ,\
+\})\
+}
